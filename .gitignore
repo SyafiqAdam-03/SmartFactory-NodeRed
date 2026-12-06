@@ -1,0 +1,9 @@
+# Node-RED runtime / credentials — never commit
+node_modules/
+flows_cred.json
+.config.*.json
+.sessions.json
+.flows.json.backup
+*.log
+.DS_Store
+Thumbs.db
