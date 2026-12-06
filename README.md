@@ -1,14 +1,22 @@
 # Smart Factory — Node-RED simulation
 
-Node-RED flow that simulates the factory side of the Smart Factory
-Quality & Inventory Ecosystem (BBN31704 / BBN31804).
+[![Version](https://img.shields.io/github/v/tag/SyafiqAdam-03/smart-factory-nodered?label=version&color=0e8a16)](https://github.com/SyafiqAdam-03/smart-factory-nodered/tags)
+[![Node-RED](https://img.shields.io/badge/Node--RED-3.1.3-8f0000)](#)
+[![Platform](https://img.shields.io/badge/platform-IRIV%20PiControl%20CM4-blue)](#)
+
+Node-RED flow that simulates the factory side of the **Smart Factory Quality
+& Inventory Ecosystem**, a UTHM final-year project (BBN31704 / BBN31804).
 
 It runs on the IRIV PiControl and pushes simulated deliveries, production
-output and inventory levels into the local Express API
-(`smart-factory-local`), which stores them in MongoDB and mirrors them to
-Supabase (`smart-factory-cloud`).
+output and inventory levels into the local Express API, which stores them in
+MongoDB and mirrors them to Supabase.
 
-```
+> **Part of a three-repository project**
+> [`smart-factory-nodered`](https://github.com/SyafiqAdam-03/smart-factory-nodered) ·
+> [`smart-factory-local`](https://github.com/SyafiqAdam-03/smart-factory-local) ·
+> [`smart-factory-cloud`](https://github.com/SyafiqAdam-03/smart-factory-cloud)
+
+```text
 Node-RED (this repo)  ->  Express API :4000  ->  MongoDB  ->  Supabase
    manual buttons          smart-factory-local            smart-factory-cloud
 ```
@@ -41,7 +49,7 @@ That is expected, not a bug.
 ## Import
 
 1. Open the editor: `http://<iriv-address>:1880`
-2. Menu -> Import -> select `flow.json` -> Import to a new flow.
+2. Menu -> Import -> select `flows.json` -> Import to a new flow.
 3. Set the API key (see below).
 4. Deploy.
 5. Open the dashboard at `http://<iriv-address>:1880/ui`.
@@ -92,3 +100,8 @@ duplicates.
 - The editor has no login configured. Do not expose port 1880 to the
   internet.
 - `flows_cred.json` (if it ever exists) is git-ignored on purpose.
+
+## Versioning
+
+Releases are tagged `vMAJOR.MINOR.PATCH`; the history is in
+[CHANGELOG.md](CHANGELOG.md).
