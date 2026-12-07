@@ -21,6 +21,13 @@ Node-RED (this repo)  ->  Express API :4000  ->  MongoDB  ->  Supabase
    manual buttons          smart-factory-local            smart-factory-cloud
 ```
 
+## System architecture
+
+![System architecture](docs/workflow.svg)
+
+The end-to-end workflow, including the quality gate, the photo upload path and
+the role matrix, is in [docs/WORKFLOW.md](docs/WORKFLOW.md).
+
 ## What is in the flow
 
 Tab **Smart Factory Input**, five inject buttons:
